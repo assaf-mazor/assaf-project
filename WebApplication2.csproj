@@ -72,8 +72,10 @@
     <Content Include="images\dog.jpg" />
     <Content Include="images\ferret.jpg" />
     <Content Include="images\dog_2.jpg" />
-    <Content Include="pages\SignIn.aspx" />
-    <Content Include="pages\SignUp.aspx" />
+    <Content Include="pages\SignIn\SignIn.aspx" />
+    <Content Include="pages\SignIn\SignIn.js" />
+    <Content Include="pages\SignUp\SignUp.aspx" />
+    <Content Include="pages\SignUp\SignUp.js" />
     <Content Include="StyleSheet.css" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -86,18 +88,18 @@
       <DependentUpon>Home.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="pages\SignIn.aspx.cs">
+    <Compile Include="pages\SignIn\SignIn.aspx.cs">
       <DependentUpon>SignIn.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="pages\SignIn.aspx.designer.cs">
+    <Compile Include="pages\SignIn\SignIn.aspx.designer.cs">
       <DependentUpon>SignIn.aspx</DependentUpon>
     </Compile>
-    <Compile Include="pages\SignUp.aspx.cs">
+    <Compile Include="pages\SignUp\SignUp.aspx.cs">
       <DependentUpon>SignUp.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="pages\SignUp.aspx.designer.cs">
+    <Compile Include="pages\SignUp\SignUp.aspx.designer.cs">
       <DependentUpon>SignUp.aspx</DependentUpon>
     </Compile>
     <Compile Include="Site.Master.cs">

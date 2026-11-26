@@ -9,12 +9,12 @@
     </asp:ContentPlaceHolder>
 </head>
 <body>
-    <form id="form1" runat="server">
+    <form runat="server">
         <div class="header">
             <div class="nav-container">
-                <a href="Home.aspx" class="nav-link">דף הבית</a> |
-                <a href="SignUp.aspx" class="nav-link">הרשמה</a> |
-                <a href="SignIn.aspx" class="nav-link">התחברות</a>
+                <a href="/pages/Home.aspx" class="nav-link">דף הבית</a> |
+                <a href="/pages/SignUp/SignUp.aspx" class="nav-link">הרשמה</a> |
+                <a href="/pages/SignIn/SignIn.aspx" class="nav-link">התחברות</a>
             </div>
         </div>
 
