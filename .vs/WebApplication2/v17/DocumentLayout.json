@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\assaf\\source\\repos\\assaf-project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\pages\\signin\\signin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:pages\\signin\\signin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\pages\\signin\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:pages\\signin\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\pages\\signup\\signup.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:pages\\signup\\signup.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\pages\\signup\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:pages\\signup\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|c:\\users\\assaf\\source\\repos\\assaf-project\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1745CF3B-3E8E-4469-9C39-DD9B0A1538F1}|WebApplication2.csproj|solutionrelative:stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SignIn.js",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignIn\\SignIn.js",
+              "RelativeDocumentMoniker": "pages\\SignIn\\SignIn.js",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignIn\\SignIn.js",
+              "RelativeToolTip": "pages\\SignIn\\SignIn.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-14T15:53:55.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignIn.aspx",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignIn\\SignIn.aspx",
+              "RelativeDocumentMoniker": "pages\\SignIn\\SignIn.aspx",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignIn\\SignIn.aspx",
+              "RelativeToolTip": "pages\\SignIn\\SignIn.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T15:53:51.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SignUp.aspx",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignUp\\SignUp.aspx",
+              "RelativeDocumentMoniker": "pages\\SignUp\\SignUp.aspx",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignUp\\SignUp.aspx",
+              "RelativeToolTip": "pages\\SignUp\\SignUp.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T15:48:46.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\StyleSheet.css",
+              "RelativeDocumentMoniker": "StyleSheet.css",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\StyleSheet.css",
+              "RelativeToolTip": "StyleSheet.css",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-14T15:47:36.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-14T15:45:59.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignUp.js",
+              "DocumentMoniker": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignUp\\SignUp.js",
+              "RelativeDocumentMoniker": "pages\\SignUp\\SignUp.js",
+              "ToolTip": "C:\\Users\\assaf\\source\\repos\\assaf-project\\pages\\SignUp\\SignUp.js",
+              "RelativeToolTip": "pages\\SignUp\\SignUp.js",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-14T15:41:27.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

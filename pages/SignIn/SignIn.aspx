@@ -6,20 +6,23 @@
 
 <asp:Content ID="Content2" ContentPlaceHolderID="MainContent" runat="server">
     <div class="main-title">התחברות</div>
-    
+
     <div class="signin-container">
-        <div class="input-group">
-            <label for="id">ID</label>
-            <input type="text" id="id" name="id" placeholder="Enter ID" />
-        </div>
+        <table class="form-table">
+            <tr>
+                <td>
+                    <label>ID</label>
+                    <input type="text" id="id" name="id" placeholder="9 digits" />
+                    <span class="field-error" id="idMsg"></span>
+                </td>
+                <td>
+                    <label>Password</label>
+                    <input type="password" id="upass" name="upass" placeholder="At least 6 characters" />
+                    <span class="field-error" id="upassMsg"></span>
+                </td>
+            </tr>
+        </table>
 
-        <div class="input-group">
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password" placeholder="Password" />
-        </div>
-
-        <div id="errorMsg" style="color: red;"></div>
-
-        <input type="submit" name="submit" value="Sign In" class="signin-btn" onclick="return validateForm();" />
+        <input type="submit" name="submit" value="Sign In" class="signin-btn" onclick="return CheckForm();" />
     </div>
 </asp:Content>
